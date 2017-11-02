@@ -7,7 +7,7 @@ connect to your ssh
 
 * get last version
 
-wget https://releases.mattermost.com/**4.1.0/mattermost-team-4.1.0-linux-amd64.tar.gz**
+wget `https://releases.mattermost.com/**4.1.0/mattermost-team-4.1.0-linux-amd64.tar.gz**`
 
 (explore mattermost website for latest version number)
 
